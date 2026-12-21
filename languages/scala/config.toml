@@ -2,6 +2,8 @@ name = "Scala"
 grammar = "scala"
 path_suffixes = ["scala", "sbt", "sc", "mill"]
 line_comments = ["// "]
+block_comment = { start = "/*", prefix = "* ", end = "*/", tab_size = 1 }
+documentation_comment = { start = "/**", prefix = "* ", end = "*/", tab_size = 1 }
 autoclose_before = ";:.,=}])"
 tab_size = 2
 increase_indent_pattern = '(^\s*(if|while|for|try)\s*(//.*)?$|(^|[^<>=!])=\s*(//.*)?$|(:|then|else|do|yield|match|catch|finally|with|=>|\?=>)\s*(//.*)?$|^\s*extension\b.*\)\s*(//.*)?$)'
